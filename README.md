@@ -18,7 +18,8 @@ It was created as a Class 12 Computer Science project to simulate real-life voti
 - Libraries: `mysql.connector`  
 
 ## file📁 screenshots📷
-
+    online_voting_system_screenshot.pdf
+    
 
 ## 📖 How It Works
 1. Users log in using their unique credentials.  
