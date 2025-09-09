@@ -5,7 +5,7 @@ import hashlib
 db = mysql.connector.connect(
     host="localhost",
     user="root",  # Replace with your MySQL username
-    password="lavi",  # Replace with your MySQL password
+    password="xyz",  # Replace with your MySQL password
     database="voting_db"
 )
 cursor = db.cursor()
@@ -123,3 +123,4 @@ main_menu()
 # Close the database connection
 cursor.close()
 db.close()
+
